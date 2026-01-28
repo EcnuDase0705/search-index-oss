@@ -1,6 +1,6 @@
 [submodule "contrib/faiss"]
 	path = contrib/faiss
-	url = git@gitlab.originhub.tech:database/faiss.git
+	url = https://github.com/OriginHubAI/faiss.git
 [submodule "contrib/scann/contrib/abseil-cpp"]
 	path = contrib/scann/contrib/abseil-cpp
 	url = https://github.com/ClickHouse/abseil-cpp.git
